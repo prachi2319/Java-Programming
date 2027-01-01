@@ -1,11 +1,12 @@
 import java.until.scanner;
-public class sum by taking input {
+public class suminput {
 public static void main(string[] args) {
-        scanner scanner = new Scanner(System.in);
-         int a =sc.nextint();
-         int a =sc.nextint();
-         int sum = a + b;
-         system.out.println("sum");
-         scanner close();
+        scanner sr = new Scanner(System.in);
+        sum.out.print("Enter first number:");
+        int a =sc.nextint();
+        sum.out.print("Enter first number:");
+        int a =sc.nextint();
+        int sum = a + b;
+        system.out.println("sum ="+sum); 
 }
 }
